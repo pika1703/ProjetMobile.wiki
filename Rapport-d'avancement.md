@@ -1,4 +1,4 @@
-# Rapport d'avancement : 
+# Rapport d'avancement 4/11 : 
 
 Pour l'instant, il reste tout à faire, seul la structure de l'application est en cours de développement c'est-à-dire : 
 - Page d'accueil
@@ -38,3 +38,38 @@ Pour l'instant, il reste tout à faire, seul la structure de l'application est e
 
 ### Terminé
 
+# Rapport d'avancement 11/11 : 
+
+L'enregistrement des dépenses est fonctionnel et la page d'accueil est quasi complète. La page "Bilan" reste à faire. L'incrustation de graphique est un succès malgré la difficulté à l'afficher correctement.
+
+## Accueil
+
+### A Faire
+- Solde du mois
+- Objectif d'épargne (barre de chargement)
+
+### Terminé
+- Dépenses du mois
+- Liste des dernières dépenses
+- Bouton pour accéder à la liste complète des dépenses
+- Graphique de répartition des dépenses du mois (pas sûr, encore à voir) → finalement un succès
+
+## Bilan
+
+### A Faire
+- $ épargnés au total
+- objectifs atteints (à voir)
+- Courbe de dépenses selon les mois (à voir)
+- Courbe d'économie selon les mois (à voir)
+
+### Terminé
+
+## Ajout d'une dépense
+
+### A Faire
+- Maj de toutes les variables associées (solde du mois, dépenses du mois, ajout à la liste des dépenses...)
+
+### Terminé
+- Bouton + d'ajout de dépense
+- Pop Up avec montant, catégorie, Nom et Date à entrer
+- Enregistrement de la dépense
