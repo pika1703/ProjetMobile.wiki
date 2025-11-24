@@ -73,3 +73,8 @@ L'enregistrement des dépenses est fonctionnel et la page d'accueil est quasi co
 - Bouton + d'ajout de dépense
 - Pop Up avec montant, catégorie, Nom et Date à entrer
 - Enregistrement de la dépense
+
+# Rapport d'avancement 24/11 : 
+
+## FIX
+Les dates stockées dans la BDD sont maintenant au format ISO (yyyy-MM-dd) pour faciliter l'affichage des dépenses par date décroissante via une requête SQL. Toutefois, certains bouts de code ont été adaptés de manière à toujours afficher les dates au format français (jj/MM/aaaa) dans l'appli pour garder l'expérience utilisateur.
