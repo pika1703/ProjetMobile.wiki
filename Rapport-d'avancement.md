@@ -80,3 +80,17 @@ Le choix du budget du mois sur la page d'accueil est maintenant implémenté et 
 
 ## FIX
 Les dates stockées dans la BDD sont maintenant au format ISO (yyyy-MM-dd) pour faciliter l'affichage des dépenses par date décroissante via une requête SQL. Toutefois, certains bouts de code ont été adaptés de manière à toujours afficher les dates au format français (jj/MM/aaaa) dans l'appli pour garder l'expérience utilisateur.
+
+## Accueil
+
+### A Faire
+- Objectif d'épargne (barre de chargement) → pas certain de le faire 
+
+### Terminé
+- **Solde du mois**
+- Dépenses du mois
+- Liste des dernières dépenses
+- Bouton pour accéder à la liste complète des dépenses
+- Graphique de répartition des dépenses du mois (pas sûr, encore à voir)
+
+Les autres catégories n'ont pas évolué depuis le dernier rapport. De ce fait, je me permets de ne pas les indiquer.
