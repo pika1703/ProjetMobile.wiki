@@ -93,4 +93,6 @@ Les dates stockées dans la BDD sont maintenant au format ISO (yyyy-MM-dd) pour 
 - Bouton pour accéder à la liste complète des dépenses
 - Graphique de répartition des dépenses du mois (pas sûr, encore à voir)
 
+## Remarque
+
 Les autres catégories n'ont pas évolué depuis le dernier rapport. De ce fait, je me permets de ne pas les indiquer.
