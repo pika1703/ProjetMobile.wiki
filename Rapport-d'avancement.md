@@ -79,7 +79,7 @@ L'enregistrement des dépenses est fonctionnel et la page d'accueil est quasi co
 Le choix du budget du mois sur la page d'accueil est maintenant implémenté et son solde restant est indiqué juste en dessous. Autrement, un fix a été fait sur les dates des objets Expense stockés dans la BDD. Le but est de pouvoir afficher correctement les dépenses de la plus récente à la plus ancienne.
 
 ## FIX
-Les dates stockées dans la BDD sont maintenant au format ISO (yyyy-MM-dd) pour faciliter l'affichage des dépenses par date décroissante via une requête SQL. Toutefois, certains bouts de code ont été adaptés de manière à toujours afficher les dates au format français (jj/MM/aaaa) dans l'appli pour garder l'expérience utilisateur.
+Les dates stockées dans la BDD sont maintenant au format ISO (yyyy-MM-dd) pour faciliter l'affichage des dépenses par date décroissante via une requête SQL. De plus, certains bouts de code ont été adaptés de manière à toujours afficher les dates au format français (jj/MM/aaaa) dans l'appli pour garder l'expérience utilisateur.
 
 ## Accueil
 
