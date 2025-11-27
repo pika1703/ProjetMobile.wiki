@@ -99,7 +99,7 @@ Les autres catégories n'ont pas évolué depuis le dernier rapport. De ce fait,
 
 # Rapport d'avancement 27/11 : 
 
-Le graphique de la page Bilan a été fait. Il doit cependant encore être peaufiné. Il affiche le total des dépenses pour chaque mois, le tout sur les 6 derniers mois. J'ai rencontré de nombreux problèmes : encore et toujours pour l'affichage (parties du graphe coupées), et aussi des problèmes d'échelles pour l'axe des ordonnés pour le faire coïncider avec la taille des barres des dépenses.
+Le graphique de la page Bilan a été fait. Il doit cependant encore être peaufiné. Il affiche le total des dépenses pour chaque mois, le tout sur les 6 derniers mois. J'ai rencontré de nombreux problèmes : encore et toujours pour l'affichage (parties du graphe coupées), et aussi des problèmes d'échelles pour l'axe des ordonnées pour le faire coïncider avec la taille des barres des dépenses.
 
 ## Bilan
 
