@@ -1,6 +1,6 @@
 # Rapport d'avancement 4/11 : 
 
-Pour l'instant, il reste tout à faire, seul la structure de l'application est en cours de développement c'est-à-dire : 
+Pour l'instant, il reste tout à faire, seule la structure de l'application est en cours de développement c'est-à-dire : 
 - Page d'accueil
 - Page bilan
 - Fonctionnalité d'ajout de dépense
