@@ -110,3 +110,18 @@ Le graphique de la page Bilan a été fait. Il doit cependant encore être peauf
 
 ### Terminé
 - Courbe de dépenses selon les mois (à voir) → vient d'être fait, mais mérite encore quelques améliorations
+
+# Rapport d'avancement 01/12 : 
+
+Une Card affichant le total des dépenses est maintenant sur la page de bilan. Le logo de l'application a également été modifié.
+
+## Bilan
+
+### A Faire
+- $ épargnés au total (à voir)
+- objectifs atteints (à voir)
+- Courbe d'économie selon les mois (à voir)
+
+### Terminé
+- Total des dépenses (new)
+- Courbe de dépenses selon les mois
